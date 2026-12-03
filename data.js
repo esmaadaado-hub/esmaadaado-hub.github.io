@@ -355,7 +355,7 @@ const SITE = {
     son: { tr: "Odak yalnızca sonuçta değil; her projenin ardındaki düşünce ve tasarım sürecinde.", en: "The focus is not only on the result, but on the thinking and design process behind each project." },
   },
 
-  // ---- 04 Projeler (12 adet) ----
+  // ---- 04 Projeler (15 adet) ----
   // gorsel: kapak görseli — boşsa renkli bir alan görünür
   projeler: [
     // ---- 1 ----
@@ -583,6 +583,60 @@ const SITE = {
       },
       gorsel: "assets/proje12/01.jpg",
       gorseller: ["assets/proje12/01.jpg", "assets/proje12/02.jpg", "assets/proje12/03.jpg", "assets/proje12/04.jpg"],
+      dosyalar: [],
+      link: "",
+    },
+    // ---- 13 ----
+    {
+      baslik: "Veloria",
+      tur: { tr: "Ticari / Ofis · ekip projesi", en: "Commercial / Office · team project" },
+      yer: "",
+      yil: "2025",
+      aciklama: {
+        tr: "Köşe parselde yükselen beş katlı bir ofis binası. Zemin katta cam cepheli bir estetik merkezi; üstünde beyaz çerçeveli ofis katları, ahşap saçaklı çatı terası ve cepheyi dikeyde bölen ahşap kaplı bir kütle var. Projenin 3D modelinde ekip içinde yer aldım.",
+        en: "A five-storey office building on a corner plot. A fully glazed aesthetics clinic on the ground floor, white-framed office floors above, a roof terrace under a timber canopy, and a timber-clad volume that breaks the façade vertically. I worked on the 3D model as part of the project team.",
+      },
+      roller: {
+        tr: ["Ekip içinde 3D model üretimi"],
+        en: ["3D modelling within the team"],
+      },
+      gorsel: "assets/proje13/01.jpg",
+      gorseller: ["assets/proje13/01.jpg", "assets/proje13/02.jpg", "assets/proje13/03.jpg", "assets/proje13/04.jpg", "assets/proje13/05.jpg"],
+      dosyalar: [],
+      link: "",
+    },
+    // ---- 14 ----
+    {
+      baslik: "Novaris",
+      tur: { tr: "Teknopark / Ofis", en: "Technology park / Office" },
+      yer: { tr: "İzmir", en: "İzmir" },
+      yil: "2023",
+      aciklama: {
+        tr: "Eğimli, palmiyelerle çevrili bir arazide kademelenen teknopark ofis blokları. Cam giydirme cepheleri boydan boya saran sarı bir bant birbirine bağlıyor; zemin kotları peyzajlı merdivenler ve rampalarla yola iniyor. Projenin teknik çizim kısımlarında çalıştım.",
+        en: "Technology-park office blocks stepping down a sloping, palm-planted site. A yellow band running along the glazed curtain walls ties the blocks together, and landscaped stairs and ramps bring each level down to the street. I worked on the project's technical drawings.",
+      },
+      roller: { tr: ["Teknik çizimler"], en: ["Technical drawings"] },
+      gorsel: "assets/proje14/01.jpg",
+      gorseller: ["assets/proje14/01.jpg", "assets/proje14/02.jpg", "assets/proje14/03.jpg", "assets/proje14/04.jpg", "assets/proje14/05.jpg", "assets/proje14/06.jpg"],
+      dosyalar: [],
+      link: "",
+    },
+    // ---- 15 ----
+    {
+      baslik: "Calyra",
+      tur: { tr: "Konut / Villa", en: "Residential / Villa" },
+      yer: "",
+      yil: "",
+      aciklama: {
+        tr: "Yeşil bir yamaçta, güvenlikli girişi olan küçük bir villa yerleşimi. İki katlı villalar koyu taş kaplama, gri paneller ve ahşap saçak altlarıyla bir arada okunuyor; bahçe terasları her villayı peyzaja bağlıyor. Projenin uygulama çizimlerinin tamamı bana ait.",
+        en: "A small gated villa settlement on a green hillside. Two-storey villas read as one family through dark stone cladding, grey panels and timber soffits, while garden terraces tie each house to the landscape. The project's construction drawings are entirely my work.",
+      },
+      roller: {
+        tr: ["Uygulama projesi (tamamı)", "Kat planları ve detaylar"],
+        en: ["Construction drawings (in full)", "Floor plans and details"],
+      },
+      gorsel: "assets/proje15/01.jpg",
+      gorseller: ["assets/proje15/01.jpg", "assets/proje15/02.jpg", "assets/proje15/03.jpg", "assets/proje15/04.jpg", "assets/proje15/05.jpg", "assets/proje15/06.jpg", "assets/proje15/07.jpg", "assets/proje15/08.jpg", "assets/proje15/09.jpg", "assets/proje15/10.jpg", "assets/proje15/11.jpg"],
       dosyalar: [],
       link: "",
     },
