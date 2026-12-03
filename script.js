@@ -9,7 +9,7 @@
   const UI = {
     tr: {
       about: "Hakkımda", experience: "Deneyim", projects: "Projeler", contact: "İletişim",
-      skills: "Yetkinlikler", software: "Yazılımlar", languages: "Diller", education: "Eğitim", certs: "Sertifikalar", viewCert: "Belgeyi gör ↗",
+      skills: "Yetkinlikler", software: "Yazılımlar", languages: "Diller", education: "Eğitim", certs: "Sertifikalar", viewCert: "Belgeyi gör ↗", refs: "Referanslar",
       portfolio: "Portfolyo", cv: "CV'yi indir", email: "E-posta", phone: "Telefon",
       social: "Sosyal", location: "Konum", top: "Başa dön ↑", view: "Projeyi gör ↗",
       selected: "Seçili işler",
@@ -21,7 +21,7 @@
     },
     en: {
       about: "About", experience: "Experience", projects: "Projects", contact: "Contact",
-      skills: "Skills", software: "Software", languages: "Languages", education: "Education", certs: "Certificates", viewCert: "View certificate ↗",
+      skills: "Skills", software: "Software", languages: "Languages", education: "Education", certs: "Certificates", viewCert: "View certificate ↗", refs: "References",
       portfolio: "Portfolio", cv: "Download CV", email: "Email", phone: "Phone",
       social: "Social", location: "Location", top: "Back to top ↑", view: "View project ↗",
       selected: "Selected work",
@@ -167,6 +167,7 @@
             <p class="label">${esc(L.education)}</p>
             <ul class="table">${rows(S.egitim)}</ul>
             ${(S.sertifikalar || []).length ? `<p class="label">${esc(L.certs)}</p><ul class="table certs">${S.sertifikalar.map((c) => `<li><span class="muted">${esc(t(c.tarih))}</span><span><span class="t">${esc(t(c.baslik))}</span><br><span class="muted">${esc(t(c.kurum))}</span></span><a class="cert" href="${esc(c.link || c.gorsel)}" target="_blank" rel="noopener"><img src="${esc(c.gorsel)}" alt="${esc(t(c.baslik))}" loading="lazy"><span>${esc(L.viewCert)}</span></a></li>`).join("")}</ul>` : ""}
+            ${(S.referanslar || []).length ? `<p class="label">${esc(L.refs)}</p><ul class="table refs">${S.referanslar.map((r) => `<li><span class="muted">${esc(t(r.unvan))}</span><span><span class="t">${esc(r.ad)}</span><br><span class="muted">${esc(t(r.kurum))}</span></span><span class="d">${t(r.gorus) ? `“${esc(t(r.gorus))}”` : ""}${r.iletisim ? `<br><span class="muted">${esc(r.iletisim)}</span>` : ""}</span></li>`).join("")}</ul>` : ""}
             ${S.cvLinki ? `<p style="margin-top:28px"><a class="red" href="${esc(S.cvLinki)}" download>${esc(L.cv)} ↓</a></p>` : ""}
           </div>
         </section>

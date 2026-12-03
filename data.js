@@ -253,6 +253,12 @@ const SITE = {
       },
     },
   ],
+  // ---- Referanslar (Deneyim bölümünde, Sertifikalar'ın altında; boşsa gizlenir) ----
+  // Örnek: { ad: "Prof. Dr. Ad Soyad", unvan: { tr: "Stüdyo hocam", en: "Studio tutor" },
+  //          kurum: { tr: "Erciyes Üniversitesi, Mimarlık Fakültesi", en: "Erciyes University, Faculty of Architecture" },
+  //          gorus: { tr: "…", en: "…" }, iletisim: "" }
+  // Referans formu: https://esmaadaado-hub.github.io/referans/
+  referanslar: [],
   // ---- Sertifikalar (Deneyim bölümünde, Eğitim'in altında) ----
   sertifikalar: [
     {
