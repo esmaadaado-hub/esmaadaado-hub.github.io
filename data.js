@@ -24,7 +24,7 @@ const SITE = {
   yil: "2026",
   koordinat: "38°43′ N — 35°29′ E", // girişte küçük pafta notu; gizlemek için "" yap
   profilFoto: "assets/ben.jpg", // boş bırakırsan gizlenir
-  cvLinki: "", // Örn: "assets/cv.pdf" — boşsa gizlenir
+  cvLinki: { tr: "assets/cv/Esma-Dado-CV.pdf", en: "assets/cv/Esma-Dado-CV-EN.pdf" }, // boşsa ("") gizlenir
 
   // ---- 01 Hakkımda ----
   ozet: {
