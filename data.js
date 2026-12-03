@@ -53,8 +53,8 @@ const SITE = {
     },
   ],
   yetkinlikler: {
-    tr: ["Görselleştirme", "Problem çözme", "Eleştirel düşünme", "Detay odaklılık", "Ekip liderliği", "İş birliği", "Zaman yönetimi", "Hızlı öğrenme"],
-    en: ["Visualization", "Problem solving", "Critical thinking", "Detail-oriented", "Team leadership", "Collaboration", "Time management", "Fast learning"],
+    tr: ["Görselleştirme", "Problem çözme", "Eleştirel düşünme", "Detay odaklılık", "İş birliği", "Zaman yönetimi", "Hızlı öğrenme"],
+    en: ["Visualization", "Problem solving", "Critical thinking", "Detail-oriented", "Collaboration", "Time management", "Fast learning"],
   },
   // Yapay zekâ araçları — Hakkımda bölümünde ayrı sütun
   // not: aracın altında görünen kısa açıklama (TASLAK — kendi kullanımına göre düzelt)
@@ -358,8 +358,8 @@ const SITE = {
         en: "A multi-block residential complex arranged around landscaped courtyards, a pond and retail ground floors. As part of the project team I worked on the 3D model and the DWG drawing sets, taking on the M1–M2 type blocks. I enjoy producing within a shared model, in step with a team.",
       },
       roller: {
-        tr: ["Ekip içinde 3D model üretimi", "DWG çizim setlerine katkı", "M1–M2 tip blokların çizimleri", "Ekip koordinasyonu ve ortak dosya düzeni"],
-        en: ["3D modelling within the team", "Contribution to the DWG drawing sets", "Drawings for the M1–M2 type blocks", "Team coordination and shared-file workflow"],
+        tr: ["Ekip içinde 3D model üretimi", "DWG çizim setlerine katkı", "M1–M2 tip blokların çizimleri", "Ortak dosya düzeninde çalışma"],
+        en: ["3D modelling within the team", "Contribution to the DWG drawing sets", "Drawings for the M1–M2 type blocks", "Shared-file workflow"],
       },
       gorsel: "assets/proje2/04.jpg",
       gorseller: ["assets/proje2/04.jpg", "assets/proje2/01.jpg", "assets/proje2/02.jpg", "assets/proje2/03.jpg", "assets/proje2/05.jpg", "assets/proje2/06.jpg", "assets/proje2/07.jpg"],
