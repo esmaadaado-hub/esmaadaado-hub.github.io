@@ -258,7 +258,28 @@ const SITE = {
   //          kurum: { tr: "Erciyes Üniversitesi, Mimarlık Fakültesi", en: "Erciyes University, Faculty of Architecture" },
   //          gorus: { tr: "…", en: "…" }, iletisim: "" }
   // Referans formu: https://esmaadaado-hub.github.io/referans/
-  referanslar: [],
+  referanslar: [
+    {
+      ad: "Fazıl Akdağ",
+      unvan: { tr: "Doç. Dr.", en: "Assoc. Prof. Dr." },
+      kurum: { tr: "Erciyes Üniversitesi Mimarlık Fakültesi · Bina Bilgisi Anabilim Dalı", en: "Erciyes University, Faculty of Architecture · Building Science" },
+    },
+    {
+      ad: "Sultan Şimşek",
+      unvan: { tr: "Öğr. Gör. Dr.", en: "Lecturer, Dr." },
+      kurum: { tr: "Erciyes Üniversitesi Mimarlık Fakültesi · Yapı Bilgisi Anabilim Dalı", en: "Erciyes University, Faculty of Architecture · Building Technology" },
+    },
+    {
+      ad: "Melikşah Koca",
+      unvan: { tr: "Arş. Gör. Dr.", en: "Research Assistant, Dr." },
+      kurum: { tr: "Erciyes Üniversitesi Mimarlık Fakültesi · Restorasyon Anabilim Dalı", en: "Erciyes University, Faculty of Architecture · Restoration" },
+    },
+    {
+      ad: "Sevde Güner",
+      unvan: { tr: "Arş. Gör. Dr.", en: "Research Assistant, Dr." },
+      kurum: { tr: "Erciyes Üniversitesi Mimarlık Fakültesi · Bina Bilgisi Anabilim Dalı", en: "Erciyes University, Faculty of Architecture · Building Science" },
+    },
+  ],
   // ---- Sertifikalar (Deneyim bölümünde, Eğitim'in altında) ----
   sertifikalar: [
     {
