@@ -257,7 +257,7 @@
             <a class="mail" href="mailto:${esc(S.eposta)}">${esc(S.eposta)}</a>
             <div class="cols">
               ${S.telefon ? `<div><h3>${esc(L.phone)}</h3><a href="tel:${esc(S.telefon.replace(/\s/g, ""))}">${esc(S.telefon)}</a></div>` : ""}
-              <div><h3>${esc(L.location)}</h3><p>${esc(t(S.konum))}</p></div>
+              <div><h3>${esc(L.location)}</h3><p>${esc(t(S.konum))}</p>${t(S.konumNotu) ? `<p class="muted" style="margin-top:6px;font-size:13px">${esc(t(S.konumNotu))}</p>` : ""}</div>
               ${social.length ? `<div><h3>${esc(L.social)}</h3><ul>${social
                 .map(([ad, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(ad)} ↗</a></li>`)
                 .join("")}</ul></div>` : ""}

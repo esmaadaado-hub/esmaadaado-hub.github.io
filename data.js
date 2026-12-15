@@ -20,9 +20,11 @@ const SITE = {
   // ---- Kimlik ----
   ad: "Esma Dado",
   unvan: { tr: "Mimar", en: "Architect" },
-  konum: { tr: "Kayseri · İstanbul, Türkiye", en: "Kayseri · Istanbul, Turkey" },
+  konum: { tr: "İstanbul, Türkiye", en: "Istanbul, Turkey" },
+  // İletişim bölümünde Konum'un altında küçük not (boşsa gizlenir)
+  konumNotu: { tr: "İstanbul'da yaşıyorum; şu an iş nedeniyle Kayseri'de ikamet ediyorum.", en: "My home is in Istanbul; I am currently based in Kayseri for work." },
   yil: "2026",
-  koordinat: "38°43′ N — 35°29′ E", // girişte küçük pafta notu; gizlemek için "" yap
+  koordinat: "41°00′ N — 28°58′ E", // girişte küçük pafta notu; gizlemek için "" yap
   profilFoto: "assets/ben.jpg", // boş bırakırsan gizlenir
   cvLinki: { tr: "assets/cv/Esma-Dado-CV.pdf", en: "assets/cv/Esma-Dado-CV-EN.pdf" }, // boşsa ("") gizlenir
 
@@ -218,7 +220,7 @@ const SITE = {
     {
       tarih: { tr: "2023 — Bugün", en: "2023 — Present" },
       baslik: { tr: "Mimari Tasarımcı", en: "Architectural Designer" },
-      yer: "İkon Proje, Kayseri",
+      yer: "İkon Proje",
       aciklama: {
         tr: "Toplu konut, teknopark, okul, otel, AVM, hangar ve villa projelerinde şantiye uygulaması, yapım teknikleri ve detaylandırma; ardından AVM, konut, otel ve villalar için iç ve dış mekân konsept tasarımı ve 3D görselleştirme.",
         en: "Site implementation, construction techniques and detailing on mass housing, technoparks, schools, hotels, malls, hangars and villas; followed by interior and exterior concept design and 3D visualization for malls, residences, hotels and villas.",
@@ -227,7 +229,7 @@ const SITE = {
     {
       tarih: { tr: "Bugün", en: "Present" },
       baslik: { tr: "Serbest Mimar", en: "Freelance Architect" },
-      yer: { tr: "Kayseri · Uzaktan", en: "Kayseri · Remote" },
+      yer: { tr: "Uzaktan", en: "Remote" },
       aciklama: {
         tr: "Konut iç mekân projeleri ve mimari yarışmalar: konsept, 2D/3D çizim, görselleştirme ve müşteri iletişimi. 2025 — 2026: Riviera Hotel, Dubai için uzaktan iç mimari proje koordinasyonu ve ürün tedariki.",
         en: "Residential interiors and architectural competitions: concept, 2D/3D drawings, visualization and client communication. 2025 — 2026: remote interior design project coordination and product procurement for the Riviera Hotel, Dubai.",
@@ -236,7 +238,7 @@ const SITE = {
     {
       tarih: "2022",
       baslik: { tr: "Mimarlık Stajyeri", en: "Architecture Intern" },
-      yer: "Esküp Yapı, Kayseri",
+      yer: "Esküp Yapı",
       aciklama: {
         tr: "Villa projelerinde 2D ve 3D çizimler, şantiyede yapım detayları ve deprem riskli binaların incelenmesi.",
         en: "2D and 3D drawings for villa projects, on-site construction details and inspection of earthquake-risk buildings.",
@@ -412,7 +414,7 @@ const SITE = {
     {
       baslik: "Nexora",
       tur: { tr: "Karma kullanım · ekip projesi", en: "Mixed-use · team project" },
-      yer: { tr: "Kayseri", en: "Kayseri" },
+      yer: "",
       yil: "2025",
       aciklama: {
         tr: "Ağaç formlu taşıyıcıların altında açılan bir iç avlu etrafında kurgulanan açık hava yaşam merkezi. Ekip olarak yürütülen projede taslak tasarım aşamasında yer aldım.",
