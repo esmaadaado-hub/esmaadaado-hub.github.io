@@ -91,7 +91,7 @@
     const rows = (items) =>
       (items || [])
         .map(
-          (d) => `<li><span class="muted">${esc(t(d.tarih))}</span>
+          (d) => `<li><span class="muted">${esc(t(d.tarih)).replace(/(Halen|Present)/, '<span class="now">$1</span>')}</span>
           <span><span class="t">${esc(t(d.baslik))}</span><br><span class="muted">${esc(t(d.yer))}</span></span>
           <span class="d">${esc(t(d.aciklama))}</span></li>`
         )

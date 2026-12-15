@@ -218,7 +218,7 @@ const SITE = {
   // ---- 02 Deneyim ----
   deneyim: [
     {
-      tarih: { tr: "2023 — Bugün", en: "2023 — Present" },
+      tarih: { tr: "2023 — Halen", en: "2023 — Present" },
       baslik: { tr: "Mimari Tasarımcı", en: "Architectural Designer" },
       yer: "İkon Proje",
       aciklama: {
@@ -227,7 +227,7 @@ const SITE = {
       },
     },
     {
-      tarih: { tr: "Bugün", en: "Present" },
+      tarih: { tr: "Halen", en: "Present" },
       baslik: { tr: "Serbest Mimar", en: "Freelance Architect" },
       yer: { tr: "Uzaktan", en: "Remote" },
       aciklama: {

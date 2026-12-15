@@ -141,7 +141,7 @@ html.cur-out .cur-dot, html.cur-out .cur-ring { opacity: 0; }
 
 /* ---------- Bölümler ---------- */
 .sec { border-top: 1px solid var(--ink); padding-top: 14px; padding-bottom: clamp(72px, 10vw, 140px); }
-.sec-head { grid-column: 1 / 4; font-size: 12.5px; display: flex; gap: 10px; align-self: start; }
+.sec-head { grid-column: 1 / 4; font-size: clamp(1.15rem, 1.7vw, 1.55rem); font-weight: 500; letter-spacing: -0.01em; line-height: 1.2; display: flex; gap: 12px; align-self: start; }
 .sec-head span { color: var(--red); }
 .sec-body { grid-column: 4 / 13; }
 
@@ -211,6 +211,10 @@ html.cur-out .cur-dot, html.cur-out .cur-ring { opacity: 0; }
 .table li:last-child { border-bottom: 1px solid var(--line); }
 .table .t { font-weight: 500; }
 .table .d { color: var(--muted); }
+.table .now { color: var(--red); font-weight: 500; display: inline-flex; align-items: center; gap: 7px; }
+.table .now::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--red); box-shadow: 0 0 0 0 rgba(163,32,27,.45); animation: nowPulse 2s ease-out infinite; }
+@keyframes nowPulse { 0% { box-shadow: 0 0 0 0 rgba(163,32,27,.45); } 70% { box-shadow: 0 0 0 7px rgba(163,32,27,0); } 100% { box-shadow: 0 0 0 0 rgba(163,32,27,0); } }
+@media (prefers-reduced-motion: reduce) { .table .now::before { animation: none; } }
 .table + .label { margin-top: 48px; }
 .certs .cert { display: flex; align-items: center; gap: 14px; font-size: 13px; transition: color .2s; }
 .certs .cert img { width: 96px; height: auto; border: 1px solid var(--line); }
