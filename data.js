@@ -347,7 +347,7 @@ const SITE = {
     son: { tr: "Odak yalnızca sonuçta değil; her projenin ardındaki düşünce ve tasarım sürecinde.", en: "The focus is not only on the result, but on the thinking and design process behind each project." },
   },
 
-  // ---- 04 Projeler (19 adet) ----
+  // ---- 04 Projeler (22 adet) ----
   // gorsel: kapak görseli — boşsa renkli bir alan görünür
   projeler: [
     // ---- 1 ----
@@ -705,6 +705,64 @@ const SITE = {
       },
       gorsel: "assets/proje19/01.jpg",
       gorseller: ["assets/proje19/01.jpg", "assets/proje19/02.jpg", "assets/proje19/03.jpg", "assets/proje19/04.jpg", "assets/proje19/05.jpg", "assets/proje19/06.jpg", "assets/proje19/07.jpg", "assets/proje19/08.jpg"],
+      dosyalar: [],
+      link: "",
+    },
+    // ---- 20 ----
+    {
+      baslik: "Lookbook 2026",
+      tur: { tr: "Kurumsal yayın / Grafik tasarım · İkon Proje", en: "Corporate publication / Graphic design · İkon Proje" },
+      yer: "",
+      yil: "2026",
+      aciklama: {
+        tr: "Çalıştığım İkon Proje için hazırladığım, ofisin 2010–2026 arasındaki seçili işlerini bir araya getiren lookbook. Firma tanıtımı, uzmanlık alanları ve Türkiye'den dünyaya projeler; ardından kentsel tasarımdan otele dokuz kategoride proje sayfaları. Kitabın tasarımı, sayfa düzeni ve görsellerin hazırlanması bana ait.",
+        en: "A lookbook I designed for İkon Proje, the office I work at, bringing together its selected work from 2010 to 2026. A company introduction, areas of expertise and projects from Turkey to the world, followed by project pages in nine categories, from urban design to hotels. The book's design, layout and image preparation are my work.",
+      },
+      roller: {
+        tr: ["Yayın tasarımı ve sayfa düzeni (InDesign)", "Görsellerin seçimi ve düzenlenmesi", "Kategori ve içerik kurgusu"],
+        en: ["Publication design and layout (InDesign)", "Selecting and editing the images", "Structuring the categories and content"],
+      },
+      gorsel: "assets/proje20/01.jpg",
+      gorseller: ["assets/proje20/01.jpg", "assets/proje20/02.jpg", "assets/proje20/03.jpg", "assets/proje20/04.jpg", "assets/proje20/05.jpg", "assets/proje20/06.jpg"],
+      dosyalar: [],
+      link: "",
+    },
+    // ---- 21 ----
+    {
+      baslik: "Penumbra",
+      tur: { tr: "Mezuniyet projesi · Konaklama / Kültür", en: "Graduation project · Hospitality / Culture" },
+      yer: { tr: "Reşadiye, Zincidere", en: "Reşadiye, Zincidere" },
+      yil: "2024 — 2025",
+      aciklama: {
+        tr: "“Penumbra — Yarı-gölge”: Erciyes Üniversitesi Mimari Tasarım 8 stüdyosunda geliştirdiğim mezuniyet projem. Işık ile gölge arasındaki geçişi, mekânın çok katmanlı ve geçişken alanlarını tanımlayan bir metafor olarak ele alıyor. Kayalık yamaca oturan teraslı konaklama birimleri, yerel taşla örülen duvarlar ve gün batımında içeriden yanan cam cepheler. Proje Yapı Dergisi'nde yayınlandı.",
+        en: "“Penumbra — half-shadow”: my graduation project, developed in the Architectural Design 8 studio at Erciyes University. It treats the passage between light and shadow as a metaphor for layered, in-between spaces. Terraced guest units settle into the rocky slope, walls are built from local stone, and glazed façades glow from within at sunset. The project was published in Yapı magazine.",
+      },
+      roller: {
+        tr: ["Konsept ve tasarım (tamamı)", "Planlar ve kesitler", "3D model ve render", "Pafta tasarımı"],
+        en: ["Concept and design (in full)", "Plans and sections", "3D model and renders", "Board design"],
+      },
+      yayin: { ad: { tr: "Yapı Dergisi'nde yayınlandı", en: "Published in Yapı magazine" }, link: "https://www.linkedin.com/feed/update/urn:li:activity:7321232707399634945/" },
+      gorsel: "assets/proje21/01.jpg",
+      gorseller: ["assets/proje21/01.jpg", "assets/proje21/02.jpg", "assets/proje21/03.jpg", "assets/proje21/04.jpg", "assets/proje21/05.jpg", "assets/proje21/06.jpg"],
+      dosyalar: [],
+      link: "",
+    },
+    // ---- 22 ----
+    {
+      baslik: "Talvera",
+      tur: { tr: "Konut + ticaret", en: "Residential + retail" },
+      yer: { tr: "Boğazlıyan, Yozgat", en: "Boğazlıyan, Yozgat" },
+      yil: "",
+      aciklama: {
+        tr: "Boğazlıyan'da, ticari bir podyum üzerinde yükselen konut kuleleri. Ahşap dokulu dikey şeritler ve beyaz balkon bantlarıyla hareketlenen cepheler, podyum çatısında ortak teras ve kafe alanı, blokların arasında peyzajlı otopark. Bu proje, İstanbul dışındaki belediyelerin imar ve proje yönetmeliklerine de hâkim olduğum işlerden biri: proje, ilgili belediyenin yönetmeliğine göre çalışıldı.",
+        en: "Residential towers rising from a retail podium in Boğazlıyan. Façades animated by timber-textured vertical strips and white balcony bands, a shared terrace and café on the podium roof, and landscaped parking between the blocks. It is one of the projects that reflect my command of zoning and building regulations beyond Istanbul: the scheme was developed to the local municipality's regulations.",
+      },
+      roller: {
+        tr: ["Belediye imar ve proje yönetmeliğine uygunluk", "Mimari proje çizimleri"],
+        en: ["Compliance with municipal zoning and building regulations", "Architectural drawings"],
+      },
+      gorsel: "assets/proje22/01.jpg",
+      gorseller: ["assets/proje22/01.jpg", "assets/proje22/02.jpg", "assets/proje22/03.jpg", "assets/proje22/04.jpg", "assets/proje22/05.jpg", "assets/proje22/06.jpg", "assets/proje22/07.jpg", "assets/proje22/08.jpg"],
       dosyalar: [],
       link: "",
     },

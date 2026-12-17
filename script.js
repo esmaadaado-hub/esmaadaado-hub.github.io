@@ -15,7 +15,7 @@
       selected: "Seçili işler",
       ai: "Yapay zekâ araçları", aiWork: "Yapay zekâ ile",
       fair: "Fuar", tasks: "Üstlendiğim görevler", post: "LinkedIn'de gör ↗",
-      role: "Üstlendiğim işler", files: "Dosyalar", download: "İndir ↓", details: "Projeyi incele →", close: "Kapat ✕", cursor: "İncele",
+      role: "Üstlendiğim işler", pub: "Yayın", files: "Dosyalar", download: "İndir ↓", details: "Projeyi incele →", close: "Kapat ✕", cursor: "İncele",
       preview: "Önizleme", previewOpen: "Önizlemeyi aç →", previewNote: "Önizleme — etkileşim kapalı. Arayüz kendi kendine oynar.",
       tryIt: "Canlı dene", tryOpen: "Aracı dene →", tryNote: "Canlı araç: tıkla, sürükle, kendi görselini yükle. Dokunana kadar kendi kendine oynar; yaptığın değişiklikler yalnız bu tarayıcıda kalır.", fullscreen: "Tam ekranda aç ↗",
     },
@@ -27,7 +27,7 @@
       selected: "Selected work",
       ai: "AI tools", aiWork: "Made with AI",
       fair: "Trade fair", tasks: "What I did", post: "See on LinkedIn ↗",
-      role: "My role", files: "Files", download: "Download ↓", details: "View project →", close: "Close ✕", cursor: "View",
+      role: "My role", pub: "Publication", files: "Files", download: "Download ↓", details: "View project →", close: "Close ✕", cursor: "View",
       preview: "Preview", previewOpen: "Open preview →", previewNote: "Preview — interaction disabled. The interface plays on its own.",
       tryIt: "Try it live", tryOpen: "Try the tool →", tryNote: "A live tool: click, drag, upload your own image. It plays on its own until you touch it; your changes stay only in this browser.", fullscreen: "Open full screen ↗",
     },
@@ -330,6 +330,7 @@
           ${roles.length ? `<p class="label">${esc(L.role)}</p><ol class="tasks">${roles
             .map((r, k) => `<li><span class="red">${nn(k + 1)}</span><div><b>${esc(r)}</b></div></li>`)
             .join("")}</ol>` : ""}
+          ${p.yayin ? `<p class="label">${esc(L.pub)}</p><p class="m-pub">${p.yayin.link ? `<a class="red" href="${esc(p.yayin.link)}" target="_blank" rel="noopener">${esc(t(p.yayin.ad))} ↗</a>` : esc(t(p.yayin.ad))}</p>` : ""}
           ${files.length ? `<p class="label">${esc(L.files)}</p><ul class="m-files">${files
             .map((d) => `<li><a href="${esc(d.link)}" download target="_blank" rel="noopener"><span>${esc(t(d.ad))}</span><span class="red">${esc(L.download)}</span></a></li>`)
             .join("")}</ul>` : t(p.dosyaNotu) ? `<p class="label">${esc(L.files)}</p><p class="m-note">${esc(t(p.dosyaNotu))}</p>` : ""}

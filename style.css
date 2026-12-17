@@ -284,6 +284,8 @@ body.locked { overflow: hidden; }
 .m-files a { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: color 0.2s; }
 .m-files a:hover { color: var(--red); }
 .m-note { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 12px 0 12px 12px; border-left: 2px solid var(--red); max-width: 44ch; }
+.m-pub { font-size: 15px; border-left: 2px solid var(--red); padding: 4px 0 4px 12px; margin-bottom: 8px; }
+.m-pub a { border-bottom: 1px solid currentColor; }
 .m-gallery { grid-column: 5 / 13; display: grid; gap: var(--gap); }
 .m-gallery figure { background: var(--line); }
 .m-gallery img { height: auto; }
