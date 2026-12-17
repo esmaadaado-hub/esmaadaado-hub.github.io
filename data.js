@@ -265,6 +265,11 @@ const SITE = {
       ad: "Melikşah Koca",
       unvan: { tr: "Arş. Gör. Dr.", en: "Research Assistant, Dr." },
       kurum: { tr: "Erciyes Üniversitesi Mimarlık Fakültesi · Restorasyon Anabilim Dalı", en: "Erciyes University, Faculty of Architecture · Restoration" },
+      iliski: { tr: "Stüdyo / proje hocam · Mimari Tasarım ve Tarihi Çevre Koruma ve Belgeleme I–II", en: "Studio / project tutor · Architectural Design and Historic Environment Conservation and Documentation I–II" },
+      gorus: {
+        tr: "Esma, mimari tasarım ve tarihi çevre koruma çalışmalarında yaratıcılığı, titizliği ve sorumluluk bilinciyle öne çıkan bir öğrencimdir. Araştırmaya açık yaklaşımı, güçlü tasarım duyarlılığı ve aldığı geri bildirimleri projelerine başarıyla yansıtması oldukça değerlidir. Kendisinin mesleki yaşamında da başarılı çalışmalar gerçekleştireceğine yürekten inanıyorum.",
+        en: "Esma is a student of mine who stands out in architectural design and historic environment conservation for her creativity, meticulousness and sense of responsibility. Her research-minded approach, strong design sensitivity and the way she successfully carries feedback into her projects are truly valuable. I sincerely believe she will produce successful work in her professional life as well.",
+      },
     },
     {
       ad: "Sevde Güner",
