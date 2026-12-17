@@ -347,7 +347,7 @@ const SITE = {
     son: { tr: "Odak yalnızca sonuçta değil; her projenin ardındaki düşünce ve tasarım sürecinde.", en: "The focus is not only on the result, but on the thinking and design process behind each project." },
   },
 
-  // ---- 04 Projeler (22 adet) ----
+  // ---- 04 Projeler (23 adet) ----
   // gorsel: kapak görseli — boşsa renkli bir alan görünür
   projeler: [
     // ---- 1 ----
@@ -763,6 +763,25 @@ const SITE = {
       },
       gorsel: "assets/proje22/01.jpg",
       gorseller: ["assets/proje22/01.jpg", "assets/proje22/02.jpg", "assets/proje22/03.jpg", "assets/proje22/04.jpg", "assets/proje22/05.jpg", "assets/proje22/06.jpg", "assets/proje22/07.jpg", "assets/proje22/08.jpg"],
+      dosyalar: [],
+      link: "",
+    },
+    // ---- 23 ----
+    {
+      baslik: "Zelora",
+      tur: { tr: "Ofis binası · Uluslararası", en: "Office building · International" },
+      yer: { tr: "Cezayir", en: "Algeria" },
+      yil: "2023",
+      aciklama: {
+        tr: "Cezayir için tasarlanan bir ofis binası. Yerel geometrik motiflerden esinlenen mavi delikli cephe paneli, kırmızı çerçeveyle vurgulanan çatı ve köşe, yuvarlatılmış döşeme bantları ve bitkilendirilmiş teraslar. Avlu çevresinde kurgulanan bloklar, ön bahçe ve otoparkla birlikte bir kampüs gibi çalışıyor. Türkiye dışında yürütülen projelerden biri.",
+        en: "An office building designed for Algeria. A blue perforated façade screen inspired by local geometric motifs, a roof and corner accented by a red frame, rounded floor bands and planted terraces. Arranged around a courtyard, the blocks work together with the front garden and parking like a small campus. One of the projects carried out outside Turkey.",
+      },
+      roller: {
+        tr: ["Ekip içinde mimari proje çalışması", "Görsellerin düzenlenmesi"],
+        en: ["Architectural design work within the team", "Editing the visuals"],
+      },
+      gorsel: "assets/proje23/01.jpg",
+      gorseller: ["assets/proje23/01.jpg", "assets/proje23/02.jpg", "assets/proje23/03.jpg", "assets/proje23/04.jpg", "assets/proje23/05.jpg", "assets/proje23/06.jpg", "assets/proje23/07.jpg"],
       dosyalar: [],
       link: "",
     },
