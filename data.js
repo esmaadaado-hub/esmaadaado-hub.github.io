@@ -347,7 +347,7 @@ const SITE = {
     son: { tr: "Odak yalnızca sonuçta değil; her projenin ardındaki düşünce ve tasarım sürecinde.", en: "The focus is not only on the result, but on the thinking and design process behind each project." },
   },
 
-  // ---- 04 Projeler (15 adet) ----
+  // ---- 04 Projeler (18 adet) ----
   // gorsel: kapak görseli — boşsa renkli bir alan görünür
   projeler: [
     // ---- 1 ----
@@ -629,6 +629,63 @@ const SITE = {
       },
       gorsel: "assets/proje15/01.jpg",
       gorseller: ["assets/proje15/01.jpg", "assets/proje15/02.jpg", "assets/proje15/03.jpg", "assets/proje15/04.jpg", "assets/proje15/05.jpg", "assets/proje15/06.jpg", "assets/proje15/07.jpg", "assets/proje15/08.jpg", "assets/proje15/09.jpg", "assets/proje15/10.jpg", "assets/proje15/11.jpg"],
+      dosyalar: [],
+      link: "",
+    },
+    // ---- 16 ----
+    {
+      baslik: "Seraya",
+      tur: { tr: "İç mimari / Otel · freelance", en: "Interior design / Hotel · freelance" },
+      yer: { tr: "Dubai, BAE", en: "Dubai, UAE" },
+      yil: "2025 — 2026",
+      aciklama: {
+        tr: "Dubai'de bir otel için hazırlanan, Arap ve İslam mimarisini çağdaş bir dille yorumlayan iç mekân konsepti. Oturma alanları, yatak odaları, banyo ve mutfak için malzeme ve ürün panoları: kemerler, geometrik desenler, traverten, pirinç ve el yapımı karolar. Freelance olarak uzaktan yürüttüğüm projede konsept panolarını hazırladım, ürün seçimini ve tedarikini koordine ettim.",
+        en: "An interior concept for a hotel in Dubai that reinterprets Arabic and Islamic architecture in a contemporary language. Material and product boards for the sitting areas, bedrooms, bath and kitchen: arches, geometric patterns, travertine, brass and handmade tiles. Working remotely as a freelancer, I prepared the concept boards and coordinated product selection and procurement.",
+      },
+      roller: {
+        tr: ["Konsept ve moodboard tasarımı", "Malzeme ve ürün seçimi", "Ürün tedariki", "Uzaktan proje koordinasyonu"],
+        en: ["Concept and mood boards", "Material and product selection", "Product procurement", "Remote project coordination"],
+      },
+      gorsel: "assets/proje16/01.jpg",
+      gorseller: ["assets/proje16/01.jpg", "assets/proje16/02.jpg", "assets/proje16/03.jpg", "assets/proje16/04.jpg"],
+      dosyalar: [],
+      link: "",
+    },
+    // ---- 17 ----
+    {
+      baslik: "Ardena",
+      tur: { tr: "İç mimari / Mutfak · freelance", en: "Interior design / Kitchen · freelance" },
+      yer: "",
+      yil: "2026",
+      aciklama: {
+        tr: "Ahşap çıtalı tavan bandı, antrasit dolaplar ve damarlı mermer tezgâhlarla kurgulanan bir konut mutfağı. Cam vitrin dolaplar ve gizli LED aydınlatmalı açık raflar mekânı yumuşatıyor; ada tezgâhı aynı zamanda kahvaltı alanı. Freelance olarak uygulama çizimlerini ve mutfak detaylarını hazırladım.",
+        en: "A residential kitchen built around a timber-slatted ceiling band, anthracite cabinetry and veined marble worktops. Glass display cabinets and open shelving with concealed LED lighting soften the space, and the island doubles as a breakfast counter. As a freelancer I prepared the construction drawings and kitchen details.",
+      },
+      roller: {
+        tr: ["Uygulama çizimleri", "Mutfak detayları", "Görselleştirme"],
+        en: ["Construction drawings", "Kitchen details", "Visualization"],
+      },
+      gorsel: "assets/proje17/01.jpg",
+      gorseller: ["assets/proje17/01.jpg", "assets/proje17/02.jpg", "assets/proje17/03.jpg", "assets/proje17/04.jpg"],
+      dosyalar: [],
+      link: "",
+    },
+    // ---- 18 ----
+    {
+      baslik: "Nektra",
+      tur: { tr: "Anıt / Mimari yarışma", en: "Memorial / Architectural competition" },
+      yer: { tr: "Güngören, İstanbul", en: "Güngören, Istanbul" },
+      yil: "2025",
+      aciklama: {
+        tr: "ALT+Q yarışmasına katıldığım, 27 Temmuz 2008 Güngören saldırısında hayatını kaybedenler için tasarlanan bir anıt mekân: “Nektra: Sessizliğin izi.” Loş beton bir salonda omuz hizasında biten yansıtıcı yüzeyler, ışıkla kazınmış isimler ve kumu akmayan, ters duran bir kum saati. Mermer, cam ve toprak; kadınları, çocukları ve erkekleri temsil ediyor. Konsepti, 3D modeli ve yarışma paftalarını hazırladım.",
+        en: "A memorial space for those who lost their lives in the Güngören attack of 27 July 2008, designed for the ALT+Q competition I took part in: “Nektra: the trace of silence.” In a dim concrete hall, reflective surfaces that end at shoulder height, names carved with light, and an upturned hourglass whose sand no longer runs. Marble, glass and earth stand for the women, children and men. I developed the concept, the 3D model and the competition boards.",
+      },
+      roller: {
+        tr: ["Yarışma katılımı (ALT+Q)", "Konsept", "3D model ve görselleştirme", "Yarışma paftaları"],
+        en: ["Competition entry (ALT+Q)", "Concept", "3D model and visualization", "Competition boards"],
+      },
+      gorsel: "assets/proje18/02.jpg",
+      gorseller: ["assets/proje18/02.jpg", "assets/proje18/01.jpg", "assets/proje18/03.jpg", "assets/proje18/04.jpg"],
       dosyalar: [],
       link: "",
     },
