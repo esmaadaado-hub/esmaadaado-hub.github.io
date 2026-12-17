@@ -347,7 +347,7 @@ const SITE = {
     son: { tr: "Odak yalnızca sonuçta değil; her projenin ardındaki düşünce ve tasarım sürecinde.", en: "The focus is not only on the result, but on the thinking and design process behind each project." },
   },
 
-  // ---- 04 Projeler (18 adet) ----
+  // ---- 04 Projeler (19 adet) ----
   // gorsel: kapak görseli — boşsa renkli bir alan görünür
   projeler: [
     // ---- 1 ----
@@ -686,6 +686,25 @@ const SITE = {
       },
       gorsel: "assets/proje18/02.jpg",
       gorseller: ["assets/proje18/02.jpg", "assets/proje18/01.jpg", "assets/proje18/03.jpg", "assets/proje18/04.jpg"],
+      dosyalar: [],
+      link: "",
+    },
+    // ---- 19 ----
+    {
+      baslik: "Verda",
+      tur: { tr: "Toplu konut · TOKİ", en: "Social housing · TOKİ" },
+      yer: { tr: "Erzincan", en: "Erzincan" },
+      yil: "2026",
+      aciklama: {
+        tr: "Erzincan'da TOKİ için hazırlanan, yeşil bir yamaçta kurgulanan toplu konut yerleşimi. Kiremit rengi ve krem panellerle bölünen dört-beş katlı bloklar, taş kaplı zemin katlar, bahçe içinde yürüyüş yolları ve gece aydınlatmasıyla canlanan bir mahalle dokusu. Projenin render çalışmalarının tamamı bana ait.",
+        en: "A social housing settlement for TOKİ in Erzincan, laid out on a green hillside. Four- and five-storey blocks divided by terracotta and cream panels, stone-clad ground floors, footpaths through the gardens and a neighbourhood that comes alive with its night lighting. All of the project's renders are my work.",
+      },
+      roller: {
+        tr: ["Render ve görselleştirme (tamamı)", "Gündüz, gece ve kuşbakışı görseller"],
+        en: ["Renders and visualization (in full)", "Day, night and aerial views"],
+      },
+      gorsel: "assets/proje19/01.jpg",
+      gorseller: ["assets/proje19/01.jpg", "assets/proje19/02.jpg", "assets/proje19/03.jpg", "assets/proje19/04.jpg", "assets/proje19/05.jpg", "assets/proje19/06.jpg", "assets/proje19/07.jpg", "assets/proje19/08.jpg"],
       dosyalar: [],
       link: "",
     },
